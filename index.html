@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>46 Industries</title>
+</head>
+<body>
+    <h1>46 Industries</h1>
+    <p>Oficjalna strona korporacji</p>
+
+    <button onclick="klik()">Kliknij</button>
+    <p>Kliknięcia: <span id="licznik">0</span></p>
+
+    <script>
+        let x = 0;
+        function klik() {
+            x++;
+            document.getElementById("licznik").innerText = x;
+        }
+    </script>
+</body>
+</html>
